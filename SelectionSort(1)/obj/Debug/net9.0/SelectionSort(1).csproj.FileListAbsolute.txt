@@ -1,0 +1,14 @@
+C:\Users\DELL\DSA\SelectionSort(1)\bin\Debug\net9.0\SelectionSort(1).exe
+C:\Users\DELL\DSA\SelectionSort(1)\bin\Debug\net9.0\SelectionSort(1).deps.json
+C:\Users\DELL\DSA\SelectionSort(1)\bin\Debug\net9.0\SelectionSort(1).runtimeconfig.json
+C:\Users\DELL\DSA\SelectionSort(1)\bin\Debug\net9.0\SelectionSort(1).dll
+C:\Users\DELL\DSA\SelectionSort(1)\bin\Debug\net9.0\SelectionSort(1).pdb
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\SelectionSort(1).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\SelectionSort(1).AssemblyInfoInputs.cache
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\SelectionSort(1).AssemblyInfo.cs
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\SelectionSort(1).csproj.CoreCompileInputs.cache
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\SelectionSort(1).dll
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\refint\SelectionSort(1).dll
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\SelectionSort(1).pdb
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\SelectionSort(1).genruntimeconfig.cache
+C:\Users\DELL\DSA\SelectionSort(1)\obj\Debug\net9.0\ref\SelectionSort(1).dll
